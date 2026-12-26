@@ -78,7 +78,8 @@ svg{flex:none}
 .cnt{background:var(--brand);color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:1px 7px}
 @media(max-width:380px){.hide-xs{display:none}}
 .pstrip{display:flex;align-items:center;justify-content:center;gap:7px;background:var(--navy);color:#fff;text-decoration:none;font-size:14px;padding:7px 10px;letter-spacing:.2px}
-.pstrip b{color:var(--gold);font-size:15.5px}
+.pstrip a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.pstrip a.n1{color:var(--gold);font-weight:800;font-size:20px}
 </style>
 <header class="top">
   <div class="wrap">
@@ -94,10 +95,7 @@ svg{flex:none}
       </button>
     </div>
   </div>
-  <a class="pstrip" href="tel:+917981104077">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-    Call / WhatsApp: <b>+91 79811 04077</b>
-  </a>
+  <div class="pstrip"><span>Call:</span><a class="n1" href="tel:+919550439176">95504 39176</a><span>|</span><a href="tel:+917981104077">79811 04077</a></div>
 </header>
 
 <!-- ===== Screen 1: Catalog ===== -->
@@ -133,7 +131,7 @@ svg{flex:none}
     </div>
     <div class="hcta">
       <a class="a1" href="#packages">See packages &amp; prices</a>
-      <a class="a2" href="tel:+917981104077">Call +91 79811 04077</a>
+      <a class="a2" href="tel:+919550439176">Call +91 95504 39176</a>
     </div>
   </div>
 </section>
@@ -290,7 +288,7 @@ main.wrap{padding-top:18px;padding-bottom:10px}
       </div>
       <dl class="info">
         <div><dt>Location</dt><dd>Nanakramguda, Financial District, Hyderabad</dd></div>
-        <div><dt>Phone</dt><dd><a href="tel:+917981104077">+91 79811 04077</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+919550439176">+91 95504 39176</a><br><a href="tel:+917981104077">+91 79811 04077</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/917981104077?text=Hello%20Asad%20Full%20Home%20Cleaning%20Services" target="_blank" rel="noopener">+91 79811 04077</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:asadfullhomedeepcleaningservices@gmail.com">asadfullhomedeepcleaningservices@gmail.com</a></dd></div>
         <div><dt>Payment</dt><dd>No advance payment · Pay after service · Transparent pricing, no hidden charges</dd></div>
@@ -305,6 +303,7 @@ main.wrap{padding-top:18px;padding-bottom:10px}
     </div>
     <div class="fband">
       <span class="fn">Asad Full Home Cleaning Services</span>
+      <a href="tel:+919550439176">Call: <b>+91 95504 39176</b></a>
       <a href="tel:+917981104077">Call / WhatsApp: <b>+91 79811 04077</b></a>
       <a href="mailto:asadfullhomedeepcleaningservices@gmail.com">asadfullhomedeepcleaningservices@gmail.com</a>
     </div>
@@ -494,7 +493,7 @@ main.wrap{padding-top:18px;padding-bottom:10px}
       <p><b>2. How we use it:</b> Your details are used only to give quotes, schedule appointments and complete the cleaning at your home. We do not sell or share your personal details with third parties.</p>
       <p><b>3. WhatsApp bookings:</b> When you confirm a booking, your details are placed into a WhatsApp message that you send to us yourself. Nothing is sent until you tap Send in WhatsApp.</p>
       <p><b>4. Analytics &amp; advertising:</b> This website uses Google Analytics and Google Ads cookies to understand visits and improve our service. You can manage cookies in your browser settings.</p>
-      <p><b>5. Contact:</b> For privacy questions, email <a href="mailto:asadfullhomedeepcleaningservices@gmail.com">asadfullhomedeepcleaningservices@gmail.com</a> or call <a href="tel:+917981104077">+91 79811 04077</a>.</p>
+      <p><b>5. Contact:</b> For privacy questions, email <a href="mailto:asadfullhomedeepcleaningservices@gmail.com">asadfullhomedeepcleaningservices@gmail.com</a> or call <a href="tel:+919550439176">+91 95504 39176</a>.</p>
     </div>
     <div class="pf"><button type="button" onclick="closeM('privacyModal')">Close</button></div>
   </div>
@@ -657,11 +656,11 @@ var WA_HELLO = 'https://wa.me/' + BIZ + '?text=' + encodeURIComponent('Hello Asa
 
 function renderBar(n, tot) {
   var box = $('bbarInner'), h = '';
-  var icons = '<a class="ic call" href="tel:+917981104077" aria-label="Call +91 79811 04077">' + PH + '</a>' +
+  var icons = '<a class="ic call" href="tel:+919550439176" aria-label="Call +91 95504 39176">' + PH + '</a>' +
               '<a class="ic wa" href="' + WA_HELLO + '" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">' + WA + '</a>';
   if (cur === 'catalogScreen') {
     if (n === 0) {
-      h = '<a class="wide call" href="tel:+917981104077">' + PH + 'Call Now</a>' +
+      h = '<a class="wide call" href="tel:+919550439176">' + PH + 'Call Now</a>' +
           '<a class="wide wa" href="' + WA_HELLO + '" target="_blank" rel="noopener">' + WA + 'WhatsApp</a>';
     } else {
       h = icons + '<button type="button" class="bmain" onclick="openCart()"><span class="t">' + fmt(tot) + '<small>' + (tot < MIN_ORDER ? 'Min. order ' + fmt(MIN_ORDER) : n + (n === 1 ? ' item' : ' items') + ' selected') + '</small></span><span>View cart →</span></button>';
@@ -823,7 +822,7 @@ function addBooking(ph) {
   keep[t] = ((l[ph] && l[ph][t]) || 0) + 1; l[ph] = keep;           // old days are dropped
   try { localStorage.setItem(LKEY, JSON.stringify(l)); } catch (e) {}
 }
-var LIMIT_MSG = 'Daily limit reached: only 5 bookings are allowed from one mobile number per day. Please try again tomorrow or call +91 79811 04077.';
+var LIMIT_MSG = 'Daily limit reached: only 5 bookings are allowed from one mobile number per day. Please try again tomorrow or call +91 95504 39176.';
 
 // Login / OTP (restored)
 window.authOtp = ''; window.isAuth = false; window.userPhone = '';
